@@ -35,12 +35,10 @@
 
 ![인트로](https://github.com/user-attachments/assets/0b1a9540-1404-4745-8c00-1b9e4cbc9e97)
 
-
 ### 프로젝트 소개
 날씨 기반 OOTD 추천 애플리케이션
 - 이 프로젝트는 사용자의 현재 날씨를 기반으로 최적의 옷차림을 추천해주는 리액트 애플리케이션입니다. 
 - 사용자에게 매일의 날씨에 적합한 스타일과 OOTD(Outfit of the Day)를 제공함으로써, 더 나은 패션 선택을 도와주는 것이 이 애플리케이션의 주요 목표입니다.
-
 
 <br/><br/>
 
@@ -81,7 +79,8 @@
   <img src="https://github.com/user-attachments/assets/acb3b092-16f5-4ad6-aa08-7df56d6f84de" alt="스타일 캐스트 배포 QR 이미지" />
 </a>
 
-<br/><br/><br/>
+<br/><br/>
+<br/>
 
 ## 02. 구현 기능 ⚙
 메인 페이지 gif 넣기
@@ -107,4 +106,5 @@
 - [회의록](https://github.com/FRONTENDSCHOOL10/Topten/wiki/%ED%9A%8C%EC%9D%98)
 
 
-<br/><br/><br/>
+<br/><br/>
+<br/>
