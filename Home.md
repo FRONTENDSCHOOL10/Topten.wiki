@@ -2,7 +2,8 @@
 <br/>
 
 # ⛅ Style Cast ☔
-![인트로](https://github.com/user-attachments/assets/0b1a9540-1404-4745-8c00-1b9e4cbc9e97)
+
+![인트로2](https://github.com/user-attachments/assets/43cfbf52-48d0-47a4-b0ad-e0eb4e281401)
 
 <br/>
 
@@ -29,7 +30,7 @@
 ## 01. 프로젝트 소개 📝
 
 ###  [스타일 캐스트(Style Cast) 프로젝트](https://stylecast.netlify.app/)
-![image](https://github.com/user-attachments/assets/5bad4817-e424-419a-b0c6-2a52f091b9c7)
+![인트로](https://github.com/user-attachments/assets/0b1a9540-1404-4745-8c00-1b9e4cbc9e97)
 
 <br/>
 
