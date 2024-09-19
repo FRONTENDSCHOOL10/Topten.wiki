@@ -2,7 +2,7 @@
 <br/>
 
 # ⛅ Style Cast ☔
-![image](https://github.com/user-attachments/assets/5bad4817-e424-419a-b0c6-2a52f091b9c7)
+![인트로](https://github.com/user-attachments/assets/0b1a9540-1404-4745-8c00-1b9e4cbc9e97)
 
 <br/>
 
