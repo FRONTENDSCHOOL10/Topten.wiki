@@ -73,7 +73,9 @@
 
 ### 배포
 
-![image](https://github.com/user-attachments/assets/acb3b092-16f5-4ad6-aa08-7df56d6f84de)
+<a href="https://stylecast.netlify.app/">
+  <img src="https://github.com/user-attachments/assets/acb3b092-16f5-4ad6-aa08-7df56d6f84de" alt="스타일 캐스트 배포 QR 이미지" />
+</a>
 
 <br/><br/><br/>
 
