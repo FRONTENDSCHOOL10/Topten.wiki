@@ -81,18 +81,14 @@ OOTD 제안: 매일 다른 스타일의 OOTD를 추천하여 사용자의 패션
 
 ## 기술 스택
 
-| 카테고리       | 기술 및 도구              | 배지                                                  |
-|----------------|----------------------------|-------------------------------------------------------|
-| **언어**       | JavaScript                 | ![JavaScript](https://img.shields.io/badge/JavaScript-000000?style=flat&logo=javascript&logoColor=F7DF1E) |
-|                | HTML                       | ![HTML](https://img.shields.io/badge/HTML-000000?style=flat&logo=html5&logoColor=E34F26) |
-| **라이브러리** | React                      | ![React](https://img.shields.io/badge/React-000000?style=flat&logo=react&logoColor=61DAFB) |
-| **상태 관리**  | Zustand                    | ![Zustand](https://img.shields.io/badge/Zustand-000000?style=flat&logo=zustand&logoColor=F4D03F) |
-| **백엔드**     | PocketBase                 | ![PocketBase](https://img.shields.io/badge/PocketBase-000000?style=flat&logo=database&logoColor=F8F8F2) |
-| **개발 도구**  | Vite                       | ![Vite](https://img.shields.io/badge/Vite-000000?style=flat&logo=vite&logoColor=646CFF) |
-|                | Prettier                   | ![Prettier](https://img.shields.io/badge/Prettier-000000?style=flat&logo=prettier&logoColor=F7B93E) |
-|                | ESLint                     | ![ESLint](https://img.shields.io/badge/ESLint-000000?style=flat&logo=eslint&logoColor=4B32C3) |
-|                | SCSS                       | ![SCSS](https://img.shields.io/badge/SCSS-000000?style=flat&logo=sass&logoColor=CC6699) |
-| **배포**       | Netlify                    | ![Netlify](https://img.shields.io/badge/Netlify-000000?style=flat&logo=netlify&logoColor=00C7B7) |
+| 카테고리  | 기술 및 도구  |
+|----------------|----------------------------|
+| **언어** | ![JavaScript](https://img.shields.io/badge/JavaScript-000000?style=flat&logo=javascript&logoColor=F7DF1E) ![HTML](https://img.shields.io/badge/HTML-000000?style=flat&logo=html5&logoColor=E34F26) |
+| **라이브러리** | ![React](https://img.shields.io/badge/React-000000?style=flat&logo=react&logoColor=61DAFB)
+| **상태 관리**  | ![Zustand](https://img.shields.io/badge/Zustand-000000?style=flat&logo=zustand&logoColor=F4D03F)
+| **개발 도구**  | ![Vite](https://img.shields.io/badge/Vite-000000?style=flat&logo=vite&logoColor=646CFF) ![Prettier](https://img.shields.io/badge/Prettier-000000?style=flat&logo=prettier&logoColor=F7B93E) ![ESLint](https://img.shields.io/badge/ESLint-000000?style=flat&logo=eslint&logoColor=4B32C3) ![SCSS](https://img.shields.io/badge/SCSS-000000?style=flat&logo=sass&logoColor=CC6699) |
+| **백엔드**     | ![PocketBase](https://img.shields.io/badge/PocketBase-000000?style=flat&logo=database&logoColor=F8F8F2) 
+| **배포**  | ![Netlify](https://img.shields.io/badge/Netlify-000000?style=flat&logo=netlify&logoColor=00C7B7) |
 
 
 
