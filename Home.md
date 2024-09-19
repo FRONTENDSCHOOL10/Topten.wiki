@@ -4,7 +4,9 @@
 # ⛅ Style Cast ☔
 **날씨 기반 오늘의 옷(OOTD) 추천 애플리케이션**
 
-![로고](https://github.com/user-attachments/assets/43cfbf52-48d0-47a4-b0ad-e0eb4e281401)
+<a href="https://stylecast.netlify.app/">
+  <img src="https://github.com/user-attachments/assets/43cfbf52-48d0-47a4-b0ad-e0eb4e281401" alt="스타일 캐스트 로고 gif" />
+</a>
 
 <br/>
 
