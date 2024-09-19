@@ -3,7 +3,7 @@
 
 # ⛅ Style Cast ☔
 
-![인트로2](https://github.com/user-attachments/assets/43cfbf52-48d0-47a4-b0ad-e0eb4e281401)
+![로고](https://github.com/user-attachments/assets/43cfbf52-48d0-47a4-b0ad-e0eb4e281401)
 
 <br/>
 
@@ -30,14 +30,15 @@
 ## 01. 프로젝트 소개 📝
 
 ###  [스타일 캐스트(Style Cast) 프로젝트](https://stylecast.netlify.app/)
+
 ![인트로](https://github.com/user-attachments/assets/0b1a9540-1404-4745-8c00-1b9e4cbc9e97)
 
-<br/>
 
 ### 프로젝트 소개
 날씨 기반 OOTD 추천 애플리케이션
 - 이 프로젝트는 사용자의 현재 날씨를 기반으로 최적의 옷차림을 추천해주는 리액트 애플리케이션입니다. 
 - 사용자에게 매일의 날씨에 적합한 스타일과 OOTD(Outfit of the Day)를 제공함으로써, 더 나은 패션 선택을 도와주는 것이 이 애플리케이션의 주요 목표입니다.
+
 
 <br/><br/>
 
