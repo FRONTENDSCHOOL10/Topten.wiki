@@ -34,13 +34,12 @@
 <br/>
 
 **배포**
-### [스타일 캐스트(Style Cast) 프로젝트](https://stylecast.netlify.app/)
+
 ![image](https://github.com/user-attachments/assets/acb3b092-16f5-4ad6-aa08-7df56d6f84de)
 
 <br/><br/>
 
-**소개**
-- 프로젝트 소개
+### 프로젝트 소개
 날씨 기반 OOTD 추천 애플리케이션
 이 프로젝트는 사용자의 현재 날씨를 기반으로 최적의 옷차림을 추천해주는 리액트 애플리케이션입니다. 사용자에게 매일의 날씨에 적합한 스타일과 OOTD(Outfit of the Day)를 제공함으로써, 더 나은 패션 선택을 도와주는 것이 이 애플리케이션의 주요 목표입니다.
 
@@ -67,18 +66,7 @@ OOTD 제안: 매일 다른 스타일의 OOTD를 추천하여 사용자의 패션
 
 <br/><br/>
 
-**기술 스택** <br/>
-
-| 카테고리  | 기술 및 도구  |
-|----------------|----------------------------|
-| **언어** | ![HTML](https://img.shields.io/badge/HTML-000000?style=flat&logo=html5&logoColor=E34F26) ![JavaScript](https://img.shields.io/badge/JavaScript-000000?style=flat&logo=javascript&logoColor=F7DF1E) |
-| **라이브러리** | ![React](https://img.shields.io/badge/React-000000?style=flat&logo=react&logoColor=61DAFB)
-| **상태 관리**  | ![Zustand](https://img.shields.io/badge/Zustand-000000?style=flat&logo=zustand&logoColor=F4D03F)
-| **개발 도구**  | ![SCSS](https://img.shields.io/badge/SCSS-000000?style=flat&logo=sass&logoColor=CC6699) ![Vite](https://img.shields.io/badge/Vite-000000?style=flat&logo=vite&logoColor=646CFF) ![Prettier](https://img.shields.io/badge/Prettier-000000?style=flat&logo=prettier&logoColor=F7B93E) ![ESLint](https://img.shields.io/badge/ESLint-000000?style=flat&logo=eslint&logoColor=4B32C3) |
-| **데이터 베이스**     | ![PocketBase](https://img.shields.io/badge/PocketBase-000000?style=flat&logo=database&logoColor=F8F8F2) 
-| **배포**  | ![Netlify](https://img.shields.io/badge/Netlify-000000?style=flat&logo=netlify&logoColor=00C7B7) |
-
-## 기술 스택
+### 기술 스택
 
 | 카테고리  | 기술 및 도구  |
 |----------------|----------------------------|
