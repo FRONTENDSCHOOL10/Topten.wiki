@@ -1,0 +1,1 @@
+[DB 설계](https://www.notion.so/DB-3d27a1a9f0fe49ad9fac297e778cbe27)
