@@ -99,7 +99,7 @@
 ### 파일명 대소문자 구분에 의한 Netilfy 배포 실패
 <img src="https://github.com/user-attachments/assets/0fe42a9f-a8ed-4394-b496-13c132c8bfb1" alt="파일명 대소문자 구분에 의한 Netilfy 배포 실패 이미지" width="850" height="450" />
 
-<br/>
+<br/><br/>
 
 **발생 시점**
 - Netilfy 배포 시 SCSS 파일 경로를 찾을 수 없다는 경고 메시지와 함께 배포를 실패하였다.
@@ -109,25 +109,53 @@
 **증상**
 - `Lookbookpage.module.scss` 파일의 이름을 `LookbookPage.module.scss` 로 변경 후 Pull Request 하려 했으나 git에서 해당 변경 사항을 인식하지 못했다.
 - vs code에서 빌드했을 때엔 오류 없이 배포 성공이라고 뜬다.
-<img src="https://github.com/user-attachments/assets/934ccaab-92ac-4099-a548-a9e9266c73ce" alt="Netilfy 배포 실패 이미지" width="850" height="450" />
+<img src="https://github.com/user-attachments/assets/934ccaab-92ac-4099-a548-a9e9266c73ce" alt="Netilfy 배포 실패 이미지" width="400" height="500" />
 
-<br/>
+<br/><br/>
 
 **원인**
-- 포켓 베이스 측의 메일링 오류인 것으로 보인다.
-[Pocketbase 비밀번호 찾기 이메일 오류](https://github.com/pocketbase/pocketbase/discussions/4809)
+- **운영체제 별 파일 시스템 차이**
+    - **VS Code 자체는 파일 시스템의 동작을 따른다.**
+        - **Windows나 macOS**는 **대소문자를 구분하지 않는다.**
+        그렇기 때문에 VS Code에서 파일 이름을 바꿔도 변경이 감지되지 않거나 제대로 적용되지 않는 문제가 발생할 수 있다.
+        - **Linux**는 **대소문자를 구분한다.**
+            - **Netlify**는 리눅스 기반의 빌드 환경을 사용하므로 파일 이름의 대소문자를 구분한다.
+        - **Git은 대소문자를 구분한다.**
+        그렇기 때문에 ****파일 이름에 대소문자 차이가 생겼을 때,  Git은 이를 새로운 파일명으로 인식해야 하지만 운영체제의 파일 시스템이 이를 무시할 경우 Git이 제대로 인식 & 처리하지 못한다.
+    - 그래서 **Windows나 macOS** 환경에서는 Git이 파일명을 변경한 것을 감지하지 못하거나, 파일 변경이 제대로 적용되지 않는 문제가 생긴다.
 
 <br/>
 
 **해결 방법**
-1. 포켓 베이스 설정에서 SMTP 메일 서버 활성화
+1. **Git 캐시를 초기화**하여 대소문자 변경을 강제로 인식시키는 방법
+
+```bash
+git rm --cached <filename>
+git add <filename>
+git commit -m "Fix filename case issue"
+```
+
+<br/>
+
+2. **Git 설정을 대소문자 구분을 강제하도록 설정**
+- 대소문자 변경을 인식하게 한다.
+
+```bash
+git config core.ignorecase false
+```
+
+<br/>
+  
+3. **파일명 강제 변경**
+- Git의 캐시를 강제로 초기화하여 대소문자 변경을 감지하도록 한다.
+  - `git mv` 명령을 사용하여 파일 이름을 임시로 변경한 후, 다시 원래 이름으로 변경하면 Git이 대소문자 변경을 인식할 수 있다.
 
 <br/>
 
 **참고**
-- [비밀번호 찾기 메일링 오류](https://www.notion.so/Error-1-5c0098dea75b44af840b857cd46e8bcc?pvs=4#bfe9a4e320064ed4bc6a461d7330f9d5)
-
-- [mailsend](https://www.mailersend.com/)
+- [Git에서 대소문자 구분 문제 해결 (StackOverflow)](https://stackoverflow.com/questions/17683458/how-do-i-commit-case-sensitive-only-filename-changes-in-git)
+- [Git과 macOS 대소문자 문제 해결 (GitHub)](https://github.com/git/git/issues/712)
+- [파일/폴더명의 대소문자를 구분하지 않는 문제](https://doqtqu.tistory.com/357)
 
 <br/><br/>
 
@@ -135,17 +163,7 @@
 
 <br/><br/>
 
-## 💥 Error 03
-### 템플릿 내부의 노드를 찾지 못하는 문제
-- **발생 시점 및 증상**
-  - 카드 컴포넌트를 동적으로 insert 하는 와중에 템플릿 내부의 노드를 찾지 못하는 문제가 발생
-<br/>
 
-- **원인**
-  - 슬라이드가 생성되기 이전에 DOM에 접근하였기 때문에 발생한 문제
-<br/>
 
-- **해결 방법**
-  - 슬라이드가 형성된 이후 해당 코드를 실행하기 위해 해당 코드를 함수로 만들고, 슬라이드 형성 후 코드에 함수 실행을 추가하여 해결
 
 <br/><br/><br/>
