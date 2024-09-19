@@ -20,7 +20,9 @@
 
 ##  💥 Error 01
 ### 포켓 베이스 메일링 기능 불가
-<img src="https://github.com/user-attachments/assets/cdf64012-66bc-498a-930f-19ce46dbffac" alt="포켓 베이스 메일링 기능 불가 이미지" width="800" height="600" />
+<img src="https://github.com/user-attachments/assets/cdf64012-66bc-498a-930f-19ce46dbffac" alt="포켓 베이스 메일링 기능 불가 이미지" width="770" height="580" />
+
+<br/>
 
 **발생 시점**
 - 비밀번호 변경 시 비밀번호 재설정 이메일을 전송하는 로직을 구현하는 중 발생하였다.
@@ -63,7 +65,7 @@
 
 **원인**
 - 포켓 베이스 측의 메일링 오류인 것으로 보인다.
-[Pocketbase 비밀번호 찾기 이메일 오류](https://github.com/pocketbase/pocketbase/discussions/4809)
+  - [Pocketbase 비밀번호 찾기 이메일 오류](https://github.com/pocketbase/pocketbase/discussions/4809)
 
 <br/>
 
@@ -93,19 +95,39 @@
 
 <br/><br/>
 
-## 💥 Error 02
-### Top level await의 사용으로 인한 오류
+##  💥 Error 02
+### 파일명 대소문자 구분에 의한 Netilfy 배포 실패
+<img src="https://github.com/user-attachments/assets/0fe42a9f-a8ed-4394-b496-13c132c8bfb1" alt="파일명 대소문자 구분에 의한 Netilfy 배포 실패 이미지" width="850" height="450" />
 
-- **발생 시점 및 증상**
-  - Pocket base의 데이터 연동을 위해 전역에서 await을 사용했을 때 vite build 시 오류가 발생
 <br/>
 
-- **원인**
-  - 전역 컨텍스트에서 await을 사용하여 발생한 문제
+**발생 시점**
+- Netilfy 배포 시 SCSS 파일 경로를 찾을 수 없다는 경고 메시지와 함께 배포를 실패하였다.
+
 <br/>
 
-- **해결 방법**
-  - 코드를 즉시 실행 함수로 수정하고 vite build 시 Top level await을 사용할 수 있도록 하는 패키지를 설치하여 해결
+**증상**
+- `Lookbookpage.module.scss` 파일의 이름을 `LookbookPage.module.scss` 로 변경 후 Pull Request 하려 했으나 git에서 해당 변경 사항을 인식하지 못했다.
+- vs code에서 빌드했을 때엔 오류 없이 배포 성공이라고 뜬다.
+<img src="https://github.com/user-attachments/assets/934ccaab-92ac-4099-a548-a9e9266c73ce" alt="Netilfy 배포 실패 이미지" width="850" height="450" />
+
+<br/>
+
+**원인**
+- 포켓 베이스 측의 메일링 오류인 것으로 보인다.
+[Pocketbase 비밀번호 찾기 이메일 오류](https://github.com/pocketbase/pocketbase/discussions/4809)
+
+<br/>
+
+**해결 방법**
+1. 포켓 베이스 설정에서 SMTP 메일 서버 활성화
+
+<br/>
+
+**참고**
+- [비밀번호 찾기 메일링 오류](https://www.notion.so/Error-1-5c0098dea75b44af840b857cd46e8bcc?pvs=4#bfe9a4e320064ed4bc6a461d7330f9d5)
+
+- [mailsend](https://www.mailersend.com/)
 
 <br/><br/>
 
