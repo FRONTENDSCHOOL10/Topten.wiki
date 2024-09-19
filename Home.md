@@ -16,7 +16,6 @@
 |       INTP      |       ISTJ      |       ENFP      |       INTJ      |
 | [Github](https://github.com/nada77777) | [Github](https://github.com/kwonboryong) | [Github](https://github.com/hammadam) | [Github](https://github.com/EraMorgett4) |
 
-
 <br/><br/>
 
 ### 목차
