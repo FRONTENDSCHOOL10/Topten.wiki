@@ -67,30 +67,29 @@ OOTD 제안: 매일 다른 스타일의 OOTD를 추천하여 사용자의 패션
 
 <br/><br/>
 
-**기술 스택** <br/>
-
-<div markdown="1" class="vertical-table">
-
-| 도구                   |                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                |
-| ---------------------- | -------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| **기술 스택**          | <img src="https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB"/> <img src="https://img.shields.io/badge/Sass-CC6699?style=for-the-badge&logo=Sass&logoColor=white"/>                                                                                                                                                                                                                                                                                      |
-| **라이브러리 및 도구** | ![image](https://github.com/user-attachments/assets/09e6d9c9-db9a-4d72-a8d6-def080a4c630) <img src="https://img.shields.io/badge/vite-646CFF?style=for-the-badge&logo=Vite&logoColor=white"/> <img src="https://img.shields.io/badge/git-F05032?style=for-the-badge&logo=git&logoColor=white"/> <img src="https://img.shields.io/badge/github-181717?style=for-the-badge&logo=github&logoColor=white"/> <img src="https://img.shields.io/badge/GSAP-Green?style=for-the-badge&logo=&logoColor=white"/> <img src="https://img.shields.io/badge/Swiper-2480E6?style=for-the-badge&logo=Swiper&logoColor=white"/> |
-| **개발 도구**          | <img src="https://img.shields.io/badge/Visual Studio Code-3E8DCC?style=for-the-badge&logo=&logoColor=white"/> <img src="https://img.shields.io/badge/Prettier-F7B93E?style=for-the-badge&logo=prettier&logoColor=black"/><img src="https://img.shields.io/badge/ESLint-4B32C3?style=for-the-badge&logo=eslint&logoColor=white"/>                                                                                                                                                                                                                                                                               |
-| **배포**               | <img src="https://img.shields.io/badge/Netlify-00C7B7?style=for-the-badge&logo=netlify&logoColor=white"/>                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                      |
-
-
 ## 기술 스택
 
 | 카테고리  | 기술 및 도구  |
 |----------------|----------------------------|
-| **언어** | ![JavaScript](https://img.shields.io/badge/JavaScript-000000?style=flat&logo=javascript&logoColor=F7DF1E) ![HTML](https://img.shields.io/badge/HTML-000000?style=flat&logo=html5&logoColor=E34F26) |
+| **언어** | ![HTML](https://img.shields.io/badge/HTML-000000?style=flat&logo=html5&logoColor=E34F26) ![JavaScript](https://img.shields.io/badge/JavaScript-000000?style=flat&logo=javascript&logoColor=F7DF1E) |
+| **라이브러리** | <img src="https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB"/>
+| **상태 관리**  | ![Zustand](https://img.shields.io/badge/Zustand-000000?style=flat&logo=zustand&logoColor=F4D03F)
+| **개발 도구**  | <img src="https://img.shields.io/badge/vite-646CFF?style=for-the-badge&logo=Vite&logoColor=white"/> <img src="https://img.shields.io/badge/Prettier-F7B93E?style=for-the-badge&logo=prettier&logoColor=black"/> <img src="https://img.shields.io/badge/ESLint-4B32C3?style=for-the-badge&logo=eslint&logoColor=white"/> |
+| **백엔드**     | ![image](https://github.com/user-attachments/assets/09e6d9c9-db9a-4d72-a8d6-def080a4c630) 
+| **배포**  | <img src="https://img.shields.io/badge/Netlify-00C7B7?style=for-the-badge&logo=netlify&logoColor=white"/>  |
+
+<br/>
+
+**기술 스택** <br/>
+
+| 카테고리  | 기술 및 도구  |
+|----------------|----------------------------|
+| **언어** | ![HTML](https://img.shields.io/badge/HTML-000000?style=flat&logo=html5&logoColor=E34F26) ![JavaScript](https://img.shields.io/badge/JavaScript-000000?style=flat&logo=javascript&logoColor=F7DF1E) |
 | **라이브러리** | ![React](https://img.shields.io/badge/React-000000?style=flat&logo=react&logoColor=61DAFB)
 | **상태 관리**  | ![Zustand](https://img.shields.io/badge/Zustand-000000?style=flat&logo=zustand&logoColor=F4D03F)
 | **개발 도구**  | ![Vite](https://img.shields.io/badge/Vite-000000?style=flat&logo=vite&logoColor=646CFF) ![Prettier](https://img.shields.io/badge/Prettier-000000?style=flat&logo=prettier&logoColor=F7B93E) ![ESLint](https://img.shields.io/badge/ESLint-000000?style=flat&logo=eslint&logoColor=4B32C3) ![SCSS](https://img.shields.io/badge/SCSS-000000?style=flat&logo=sass&logoColor=CC6699) |
 | **백엔드**     | ![PocketBase](https://img.shields.io/badge/PocketBase-000000?style=flat&logo=database&logoColor=F8F8F2) 
 | **배포**  | ![Netlify](https://img.shields.io/badge/Netlify-000000?style=flat&logo=netlify&logoColor=00C7B7) |
-
-
 
 <br/><br/><br/>
 
