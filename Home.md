@@ -28,14 +28,14 @@
 
 ## 01. 프로젝트 소개 📝
 
-###  [스타일 캐스트(Style Cast) 프로젝트]()
+###  [스타일 캐스트(Style Cast) 프로젝트](https://stylecast.netlify.app/)
 
 이미지
 
 <br/>
 
 **배포**
-### [스타일 캐스트(Style Cast) 프로젝트]()
+### [스타일 캐스트(Style Cast) 프로젝트](https://stylecast.netlify.app/)
 ![image](https://github.com/user-attachments/assets/acb3b092-16f5-4ad6-aa08-7df56d6f84de)
 
 <br/><br/>
