@@ -31,7 +31,7 @@
 ###  [스타일 캐스트(Style Cast) 프로젝트](https://stylecast.netlify.app/)
 ![image](https://github.com/user-attachments/assets/5bad4817-e424-419a-b0c6-2a52f091b9c7)
 
-<br/><br/>
+<br/>
 
 ### 프로젝트 소개
 날씨 기반 OOTD 추천 애플리케이션
