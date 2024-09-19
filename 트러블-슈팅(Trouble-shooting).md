@@ -86,7 +86,7 @@
 
 ---
 
-<br/><br/>
+<br/>
 
 ##  💥 Error 02: 파일명 대소문자 구분에 의한 Netilfy 배포 실패
 <img src="https://github.com/user-attachments/assets/0fe42a9f-a8ed-4394-b496-13c132c8bfb1" alt="파일명 대소문자 구분에 의한 Netilfy 배포 실패 이미지" width="850" height="450" />
@@ -152,7 +152,7 @@ git config core.ignorecase false
 
 ---
 
-<br/><br/>
+<br/>
 
 ##  💥 Error 03: HEAD.lock 파일 존재로 인한 Git 명령어 실행 불가
 <img src="https://github.com/user-attachments/assets/b5621331-f93d-4935-b1cc-94b80137fe12" alt="HEAD.lock 파일 존재로 인한 Git 명령어 실행 불가 이미지" width="850" height="450" />
