@@ -20,7 +20,7 @@
 
 ##  💥 Error 01
 ### 포켓 베이스 메일링 기능 불가
-<img src="https://github.com/user-attachments/assets/cdf64012-66bc-498a-930f-19ce46dbffac" alt="포켓 베이스 메일링 기능 불가 이미지" width="900" height="750" />
+<img src="https://github.com/user-attachments/assets/cdf64012-66bc-498a-930f-19ce46dbffac" alt="포켓 베이스 메일링 기능 불가 이미지" width="800" height="600" />
 
 **발생 시점**
 - 비밀번호 변경 시 비밀번호 재설정 이메일을 전송하는 로직을 구현하는 중 발생하였다.
@@ -62,12 +62,30 @@
 <br/>
 
 **원인**
-  - .gitignore 파일이 존재하지 않아 node_modules를 추적하며 충돌이 발생
+- 포켓 베이스 측의 메일링 오류인 것으로 보인다.
+[Pocketbase 비밀번호 찾기 이메일 오류](https://github.com/pocketbase/pocketbase/discussions/4809)
 
 <br/>
 
 **해결 방법**
-  - 기존의 node_modules 파일을 삭제, .gitignore 파일을 다시 추가하여 node_modules를 추적하지 못하도록 하여 해결
+1. 포켓 베이스 설정에서 SMTP 메일 서버 활성화
+2. SMTP 서비스를 제공하는 무료 서버 호스팅 [Mailersend](https://www.mailersend.com/) 사이트 활용
+3. Add domain으로 새로운 임시 도메인 생성
+4. mailserver에서 도메인 설정
+5. 포켓 베이스의 STMP 설정에서 mailserver의 도메인 정보를 설정
+    - Username부분에 입력한 메일주소는 
+    Sender address 있는 부분이랑 일치해야 에러가 나지 않는다.
+    - Sender address: 송신 주소
+        - 변경 불가능(고정해야 한다.)
+    - Sender name: 이메일 수신할 때 뜨는 송신자 이름
+        - 변경 가능
+
+<br/>
+
+**참고**
+- [비밀번호 찾기 메일링 오류](https://www.notion.so/Error-1-5c0098dea75b44af840b857cd46e8bcc?pvs=4#bfe9a4e320064ed4bc6a461d7330f9d5)
+
+- [mailsend](https://www.mailersend.com/)
 
 <br/><br/>
 
@@ -77,6 +95,7 @@
 
 ## 💥 Error 02
 ### Top level await의 사용으로 인한 오류
+
 - **발생 시점 및 증상**
   - Pocket base의 데이터 연동을 위해 전역에서 await을 사용했을 때 vite build 시 오류가 발생
 <br/>
