@@ -2,7 +2,7 @@
 
 <br/>
 
-## ✊ 규칙
+## 규칙
 <details>
   <summary>규칙</summary>
 <br/>
@@ -18,7 +18,7 @@
 
 <br/>
 
-## 💻 Git
+## Git
 <details>
   <summary>Git</summary>
 <br/>
@@ -59,7 +59,7 @@ footer(생략 가능) -> 꼬리말
 
 <br/><br/>
 
-## 📑 파일
+## 파일
 <details>
   <summary>파일 명</summary>
 <br/>
@@ -71,7 +71,7 @@ footer(생략 가능) -> 꼬리말
 
 <br/><br/>
 
-## 😸 변수
+## 변수
 <details>
   <summary>변수</summary>
 <br/>
@@ -97,7 +97,7 @@ footer(생략 가능) -> 꼬리말
 
 <br/><br/>
 
-## 💙 CSS
+## CSS
 <details>
   <summary>CSS</summary>
 <br/>
