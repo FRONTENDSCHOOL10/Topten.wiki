@@ -11,6 +11,11 @@
 2. [Error 2: 파일명 대소문자 구분에 의한 Netilfy 배포 실패](#error-02)
 3. [Error 3: HEAD.lock 파일 존재로 인한 Git 명령어 실행 불가](#error-03)
 
+1. [Error 1: 포켓 베이스 메일링 기능 불가](#error-1-포켓-베이스-메일링-기능-불가)
+2. [Error 2: 파일명 대소문자 구분에 의한 Netilfy 배포 실패](#error-2-파일명-대소문자-구분에-의한-netilfy-배포-실패)
+3. [Error 3: HEAD.lock 파일 존재로 인한 Git 명령어 실행 불가](#error-3-headlock-파일-존재로-인한-git-명령어-실행-불가)
+
+
 <br/><br/>
 
 ---
