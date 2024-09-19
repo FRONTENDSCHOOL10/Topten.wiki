@@ -9,10 +9,12 @@
 
 ### 👩‍🚀 Members 🧑‍🚀
 
-| 곽승헌 | 권보령 | 함정민 | 황선우 |
-|----------|----------|----------|----------|
-| INTP | ISTJ | ENFP | INTJ |
-| [Github](https://github.com/nada77777)  | [Github](https://github.com/kwonboryong)  | [Github](https://github.com/hammadam)  | [Github](https://github.com/EraMorgett4)  |
+|     곽승헌     |     권보령     |     함정민     |     황선우     |
+|:--------------:|:--------------:|:--------------:|:--------------:|
+| **조장** <br/> (Team Master) | **문서 기록 마스터** <br/> (Notion, github Wiki) | **디자인 마스터** <br/> (Design Master) | **스크럼 마스터** <br/> (Scrum Master) |
+|       INTP      |       ISTJ      |       ENFP      |       INTJ      |
+| [Github](https://github.com/nada77777) | [Github](https://github.com/kwonboryong) | [Github](https://github.com/hammadam) | [Github](https://github.com/EraMorgett4) |
+
 
 <br/><br/>
 
