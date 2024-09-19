@@ -22,21 +22,16 @@
 ### 포켓 베이스 메일링 기능 불가
 <img src="https://github.com/user-attachments/assets/cdf64012-66bc-498a-930f-19ce46dbffac" alt="포켓 베이스 메일링 기능 불가 이미지" width="770" height="580" />
 
-<br/>
+<br/><br/>
 
-**발생 시점**
+**발생 시점 및 증상**
 - 비밀번호 변경 시 비밀번호 재설정 이메일을 전송하는 로직을 구현하는 중 발생하였다.
+- 성공적으로 데이터 존재 여부를 확인하고 출력까지 하지만 실제로 이메일이 이메일 주소로 전송되지 않았다.
 
-<br/>
+<br/><br/>
 
 **구현 로직**
 - 사용자가 입력한 이메일이 데이터 베이스에 존재할 경우, 해당 이메일로 비밀번호 설정을 요청하는 이메일 전송한다.
-
-<br/>
-
-**증상**
-- 성공적으로 데이터 존재 여부를 확인하고 출력까지 하지만 실제로 이메일이 이메일 주소로 전송되지 않았다.
-
 ```
 // 데이터 검증 및 서버 요청
   try {
@@ -61,13 +56,13 @@
   }
 ```
 
-<br/>
+<br/><br/>
 
 **원인**
 - 포켓 베이스 측의 메일링 오류인 것으로 보인다.
   - [Pocketbase 비밀번호 찾기 이메일 오류](https://github.com/pocketbase/pocketbase/discussions/4809)
 
-<br/>
+<br/><br/>
 
 **해결 방법**
 1. 포켓 베이스 설정에서 SMTP 메일 서버 활성화
@@ -82,7 +77,7 @@
     - Sender name: 이메일 수신할 때 뜨는 송신자 이름
         - 변경 가능
 
-<br/>
+<br/><br/>
 
 **참고**
 - [비밀번호 찾기 메일링 오류](https://www.notion.so/Error-1-5c0098dea75b44af840b857cd46e8bcc?pvs=4#bfe9a4e320064ed4bc6a461d7330f9d5)
@@ -104,7 +99,7 @@
 **발생 시점**
 - Netilfy 배포 시 SCSS 파일 경로를 찾을 수 없다는 경고 메시지와 함께 배포를 실패하였다.
 
-<br/>
+<br/><br/>
 
 **증상**
 - `Lookbookpage.module.scss` 파일의 이름을 `LookbookPage.module.scss` 로 변경 후 Pull Request 하려 했으나 git에서 해당 변경 사항을 인식하지 못했다.
@@ -114,17 +109,16 @@
 <br/><br/>
 
 **원인**
-- **운영체제 별 파일 시스템 차이**
-    - **VS Code 자체는 파일 시스템의 동작을 따른다.**
-        - **Windows나 macOS**는 **대소문자를 구분하지 않는다.**
-        그렇기 때문에 VS Code에서 파일 이름을 바꿔도 변경이 감지되지 않거나 제대로 적용되지 않는 문제가 발생할 수 있다.
-        - **Linux**는 **대소문자를 구분한다.**
-            - **Netlify**는 리눅스 기반의 빌드 환경을 사용하므로 파일 이름의 대소문자를 구분한다.
-        - **Git은 대소문자를 구분한다.**
-        그렇기 때문에 ****파일 이름에 대소문자 차이가 생겼을 때,  Git은 이를 새로운 파일명으로 인식해야 하지만 운영체제의 파일 시스템이 이를 무시할 경우 Git이 제대로 인식 & 처리하지 못한다.
-    - 그래서 **Windows나 macOS** 환경에서는 Git이 파일명을 변경한 것을 감지하지 못하거나, 파일 변경이 제대로 적용되지 않는 문제가 생긴다.
+- **VS Code 자체는 파일 시스템의 동작을 따른다.**
+  - **Windows나 macOS**는 **대소문자를 구분하지 않는다.** <br/>
+      그렇기 때문에 VS Code에서 파일 이름을 바꿔도 변경이 감지되지 않거나 제대로 적용되지 않는 문제가 발생할 수 있다.
+  - **Linux**는 **대소문자를 구분한다.**
+       - **Netlify**는 리눅스 기반의 빌드 환경을 사용하므로 파일 이름의 대소문자를 구분한다.
+  - **Git은 대소문자를 구분한다.** <br/>
+      그렇기 때문에 파일 이름에 대소문자 차이가 생겼을 때,  Git은 이를 새로운 파일명으로 인식해야 하지만 운영체제의 파일 시스템이 이를 무시할 경우 Git이 제대로 인식 & 처리하지 못한다. <br/>
+  ➡︎ 그래서 **Windows나 macOS** 환경에서는 Git이 파일명을 변경한 것을 감지하지 못하거나, 파일 변경이 제대로 적용되지 않는 문제가 생긴다.
 
-<br/>
+<br/><br/>
 
 **해결 방법**
 1. **Git 캐시를 초기화**하여 대소문자 변경을 강제로 인식시키는 방법
@@ -150,7 +144,7 @@ git config core.ignorecase false
 - Git의 캐시를 강제로 초기화하여 대소문자 변경을 감지하도록 한다.
   - `git mv` 명령을 사용하여 파일 이름을 임시로 변경한 후, 다시 원래 이름으로 변경하면 Git이 대소문자 변경을 인식할 수 있다.
 
-<br/>
+<br/><br/>
 
 **참고**
 - [Git에서 대소문자 구분 문제 해결 (StackOverflow)](https://stackoverflow.com/questions/17683458/how-do-i-commit-case-sensitive-only-filename-changes-in-git)
@@ -181,7 +175,7 @@ git config core.ignorecase false
 - 그러나 비정상적인 종료(ex. Git 프로세스가 강제로 종료되거나 시스템 오류)가 발생하면, 잠금 파일이 삭제되지 않고 남아 있을 수 있다. 
 이로 인해 이후 Git 명령어를 실행할 때, "잠금 파일이 이미 존재"한다는 에러가 발생하게 된다.
 
-<br/>
+<br/><br/>
 
 **해결 방법**
 - Git의 잠금 파일을 수동으로 삭제
@@ -191,7 +185,7 @@ cd ~/Topten-react-project/Topten/.git
 rm HEAD.lock
 ```
 
-<br/>
+<br/><br/>
 
 **참고**
 - [cannot lock ref 'HEAD': Unable to create 'G:/folder/.git/HEAD.lock': File exists](https://stackoverflow.com/questions/64413854/fatal-cannot-lock-ref-head-unable-to-create-g-folder-git-head-lock-file)
