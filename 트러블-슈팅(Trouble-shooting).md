@@ -163,7 +163,39 @@ git config core.ignorecase false
 
 <br/><br/>
 
+##  💥 Error 03
+### HEAD.lock 파일 존재로 인한 Git 명령어 실행 불가
+<img src="https://github.com/user-attachments/assets/b5621331-f93d-4935-b1cc-94b80137fe12" alt="HEAD.lock 파일 존재로 인한 Git 명령어 실행 불가 이미지" width="850" height="450" />
 
+<br/><br/>
 
+**발생 시점 및 증상**
+- git에서 브랜치를 변경하려고 `git switch` 명령어를 실행했을 때 발생하였다.
+- `"Another git process seems to be running"`이라는 메시지와 함께 `HEAD.lock` 파일이 이미 존재하여 명령어 실행이 불가능한 상태였다.
+
+<br/><br/>
+
+**원인**
+- Git은 여러 Git 명령어가 동시에 실행되지 않도록 보호하기 위해 잠금 파일(`HEAD.lock`)을 생성한다. 
+이 잠금 파일은 커밋, 브랜치 전환 등 중요한 작업이 진행 중일 때 생성되며, 해당 작업이 완료되면 Git이 자동으로 삭제한다.
+- 그러나 비정상적인 종료(ex. Git 프로세스가 강제로 종료되거나 시스템 오류)가 발생하면, 잠금 파일이 삭제되지 않고 남아 있을 수 있다. 
+이로 인해 이후 Git 명령어를 실행할 때, "잠금 파일이 이미 존재"한다는 에러가 발생하게 된다.
+
+<br/>
+
+**해결 방법**
+- Git의 잠금 파일을 수동으로 삭제
+```bash
+cd ~/Topten-react-project/Topten/.git
+
+rm HEAD.lock
+```
+
+<br/>
+
+**참고**
+- [cannot lock ref 'HEAD': Unable to create 'G:/folder/.git/HEAD.lock': File exists](https://stackoverflow.com/questions/64413854/fatal-cannot-lock-ref-head-unable-to-create-g-folder-git-head-lock-file)
+
+- [git 문서](https://git-scm.com/docs/git#Documentation/git.html)
 
 <br/><br/><br/>
