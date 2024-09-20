@@ -1,5 +1,3 @@
-<br/>
-
 # DB 설계
 
 ### 목차
@@ -11,6 +9,8 @@
 6. [북마크 관리 리스트](#6-북마크-관리-리스트)
 
 <br/><br/>
+
+---
 
 ## 1. 회원정보
 ![image](https://github.com/user-attachments/assets/a3429c40-877d-4609-b26e-555b87342792)
@@ -82,6 +82,8 @@
 <br/><br/>
 
 ## 3. 룩북
+![image](https://github.com/user-attachments/assets/1bb1af76-507c-4655-9103-126a648b69b7)
+
 ### 3.1. 의상카드 관리
 - 룩북에서 의상카드를 관리한다.
 ### 3.2. 계절 필터
@@ -90,6 +92,8 @@
 <br/><br/>
 
 ## 4. 좋아요 관리
+![image](https://github.com/user-attachments/assets/353b327e-1eaa-4736-8849-d00ec3c70175)
+
 ### 4.1. 좋아요 필터링
 - 좋아요한 의상카드들만 수집한다.
 ### 4.2. 필터링 기준
@@ -103,6 +107,7 @@
 <br/><br/>
 
 ## 6. 북마크 관리 리스트
+![image](https://github.com/user-attachments/assets/2e6cce83-66c2-48ac-9b40-cedf378af2f2)
 
 ### 6.1. 북마크 컴포넌트
 1. **날짜**: `bookmarkDate` (DateTime)이다.
