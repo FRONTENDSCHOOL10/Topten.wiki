@@ -13,6 +13,7 @@
 <br/><br/>
 
 ## 1. 회원정보
+![image](https://github.com/user-attachments/assets/a3429c40-877d-4609-b26e-555b87342792)
 
 ### 1.1. 필수
 1. **아이디**: `userID` (Plain text)이다.
@@ -43,6 +44,7 @@
 <br/><br/>
 
 ## 2. 의상 카드
+![image](https://github.com/user-attachments/assets/57309ad9-8d81-45d8-bfe6-e6844049d4b1)
 
 ### 2.1. 제품명
 - **제품명**: `costumeTitle` (Plain text)이다.
