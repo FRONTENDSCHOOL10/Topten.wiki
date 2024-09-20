@@ -15,7 +15,7 @@
 ## 1. 회원정보
 ![image](https://github.com/user-attachments/assets/a3429c40-877d-4609-b26e-555b87342792)
 
-### 필수
+**필수**
 1. **아이디**: `userID` (Plain text)
 2. **이메일**: `userEmail` (Email)
 3. **비밀번호**: `userPassword` (Plain text)
@@ -23,7 +23,7 @@
 
 <br/>
 
-### 닉네임
+**닉네임**
 - **닉네임**: `userNickName` (Plain text)
 
 <br/>
