@@ -34,8 +34,7 @@
 ## 01. 프로젝트 소개 📝
 
 ###  [스타일 캐스트(Style Cast) 프로젝트](https://stylecast.netlify.app/)
-
-![인트로](https://github.com/user-attachments/assets/0b1a9540-1404-4745-8c00-1b9e4cbc9e97)
+<img src="https://github.com/user-attachments/assets/0b1a9540-1404-4745-8c00-1b9e4cbc9e97" alt="인트로 페이지" width="800" height="500">
 
 ### 프로젝트 소개
 기온만으로는 적절한 옷차림을 결정하기 어려운 경우가 많습니다. <br/>
@@ -85,7 +84,7 @@
 <br/>
 
 ## 02. 구현 기능 ⚙
-![메인1](https://github.com/user-attachments/assets/9768d1bb-b149-467b-b18f-abb13e4d572b)
+<img src="https://github.com/user-attachments/assets/9768d1bb-b149-467b-b18f-abb13e4d572b" alt="메인 페이지" width="500" height="870">
 
 <br/>
 
