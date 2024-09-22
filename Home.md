@@ -86,7 +86,7 @@
 ## 02. 구현 기능 ⚙
 <img src="https://github.com/user-attachments/assets/9768d1bb-b149-467b-b18f-abb13e4d572b" alt="메인 페이지" width="500" height="870">
 
-<br/>
+<br/><br/>
 
 - [기능 구현](https://github.com/FRONTENDSCHOOL10/Topten/wiki/%EA%B8%B0%EB%8A%A5-%EA%B5%AC%ED%98%84)
 
