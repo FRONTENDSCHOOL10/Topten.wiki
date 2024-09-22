@@ -85,7 +85,7 @@
 <br/>
 
 ## 02. 구현 기능 ⚙
-메인 페이지 gif 넣기
+![메인1](https://github.com/user-attachments/assets/9768d1bb-b149-467b-b18f-abb13e4d572b)
 
 <br/>
 
