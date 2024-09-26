@@ -35,6 +35,12 @@
 
 ###  [스타일 캐스트(Style Cast) 프로젝트](https://stylecast.netlify.app/)
 <img src="https://github.com/user-attachments/assets/0b1a9540-1404-4745-8c00-1b9e4cbc9e97" alt="인트로 페이지" width="800" height="500">
+ 
+
+### 기간
+2024.08.26 ~ 09.24
+
+<br/>
 
 ### 프로젝트 소개
 기온만으로는 적절한 옷차림을 결정하기 어려운 경우가 많습니다. <br/>
